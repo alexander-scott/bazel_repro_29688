@@ -1,0 +1,3 @@
+# Presence of this BUILD file makes data/sub a package, so the `data`
+# source directory "crosses a package boundary".
+filegroup(name = "x")

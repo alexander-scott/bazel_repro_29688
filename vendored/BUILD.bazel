@@ -1,0 +1,8 @@
+# Consume the source directory `data` directly (it contains the sub-package data/sub).
+genrule(
+    name = "srcs",
+    srcs = ["data"],
+    outs = ["listing.txt"],
+    cmd = "find $(location data) -type f | sort > $@",
+    visibility = ["//visibility:public"],
+)
